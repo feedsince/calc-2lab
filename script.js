@@ -88,7 +88,6 @@ window.onload = function () {
             const percentValue = (base * num) / 100;
             b = percentValue.toString();
         } else {
-            // Иначе просто делим на 100
             a = (num / 100).toString();
         }
         updateDisplay();
